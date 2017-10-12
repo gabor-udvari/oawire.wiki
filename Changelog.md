@@ -1,0 +1,19 @@
+# Version 0.1.3 #
+  * Compatible with Firefox 3.5 - 10.0a1
+  * Fixed backward compatibility with FF 3.5 and 3.6
+  * IPv6 support
+  * Code cleanup and security fix
+
+# Version 0.1.2 #
+  * Compatible with Firefox 4.0 - 7.0
+
+# Version 0.1.1a #
+
+  * Compatible with Firefox 4.0 - 6.0
+  * Italian translation added (thanks Gig)
+
+# Version 0.1 #
+
+  * Compatible with Firefox 3.0 - 3.6
+  * Initial release
+  * Support for dpmaster and OA Protocol links
